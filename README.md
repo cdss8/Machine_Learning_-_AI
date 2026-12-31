@@ -1,97 +1,70 @@
-# AI-ML
+## AI-ML
 
-**Laboratory 1**
+### 1 Analysis and visualization
 
-***Задание 1. Исследовательский анализ и визуализация данных***
+Python program that loads a dataset, performs exploratory data analysis on this data, and visualizes a set of dependencies between attributes in the options listed below using the matplotlib and sns libraries. The program:
 
-Напишите программу на Python, которая загружает набор данных, выполняет исследовательский анализ этих данных и визуализирует набор зависимостей между атрибутами в вариантах, перечисленных ниже, с помощью библиотек matplotlib и sns.
-1. Получить описание набора данных и список атрибутов, получить количество пропущенных значений для каждого атрибута.
-2. Обработка отсутствующих значений (удаление строк/удаление атрибутов/изменение значений)
-3. Постройте pairplot для пяти признаков из набора данных.
-Добавьте легенду и подпись для каждого изображения в следующих задачах.
-4. Выберите не менее двух атрибутов с определенным распределением значений и покажите это распределение гистограммами hist и kdeplot, jointplot
-5. Выберите некоторые из атрибутов и просмотрите корреляцию между ними в виде тепловой карты. Затем создайте тепловую карту, показывающую только высокие значения прямой и обратной корреляции.
-6. Выберите три атрибута (с определенным распределением значений), целевую переменную (категориальную) и отобразите для них диаграммы с областями (блочная диаграмма).
-7. Визуализируйте некоторую статистику для различных атрибутов, используя следующие инструменты: Violinplot, Countplot, FacetGrid, Stripplot, Swarmplot, Catplot, Pie.
-Напишите краткий обзор наиболее интересных взаимосвязей, которые вы обнаружили в данных.
+1. Obtains a description of the dataset and a list of attributes, and obtains the number of missing values for each attribute.
+2. Handles missing values (deleting rows/deleting attributes/changing values)
+3. Creates a pairplot for five features from the dataset.
+4. Selects at least two attributes with a specific value distribution and displays this distribution using histograms and kdeplot, jointplot.
+5. Selects some of the attributes and view the correlation between them in the form of a heatmap. Then creates a heatmap showing only high values of direct and inverse correlation.
+6. Selects three attributes (with a specific value distribution), a target variable (categorical), and displays area charts (box plot) for them.
+7. Visualizes some statistics for various attributes using the following tools: Violinplot, Countplot, FacetGrid, Stripplot, Swarmplot, Catplot, Pie.d in the data.
 
-Выборка:
+Datasets:
 
-Лесные пожары (https://archive.ics.uci.edu/ml/datasets/Forest+Fires);
+1. https://archive.ics.uci.edu/ml/datasets/Forest+Fires;
+2. https://archive.ics.uci.edu/ml/datasets/Wine+Quality, winequality-red.csv;
+3. https://archive.ics.uci.edu/ml/datasets/Bike+Sharing+Dataset, day.csv;
 
-Качество вина (https://archive.ics.uci.edu/ml/datasets/Wine+Quality), winequality-red.csv;
+### 2 Classifiers
 
-Аренда велосипедов (https://archive.ics.uci.edu/ml/datasets/Bike+Sharing+Dataset), day.csv;
+Python program that loads a dataset and performs the tasks of building binary classifiers, selecting model hyperparameters, and analyzing the performance of classification models.
 
---
---
---
+1. Performs preprocessing of the dataset.
+2. Builds classification models using the RandomForest, DecisionTree, and LogisticRegression algorithms.
+3. Visualizes the importance values of the features for the models.
+4. Writes a short conclusion about the most interesting dependencies you discovered as a result of completing the work.
 
+Datasets:
 
+1. https://archive.ics.uci.edu/ml/datasets/Covertype
 
+### 3 Regression
 
-**Laboratory 2**
+Python program that trains four regression models built on a dataset using four algorithms:
 
-***Задание 2. Классификаторы***
+1. Linear regression
+2. Polynomial regression
+3. Regressor based on a random forest, and one of the following tools:
+   1. Gaussian Process Regression
+   2. Support Vector Regression
+   3. Gradient Boosting Regressor
+4. AdaBoost Regressor.
+   The goal is to investigate the performance of algorithms with different hyperparameter values.
 
-Написать программу на Python, которая загружает набор данных и выполняет задачи построения бинарных классификаторов, подбора гиперпараметров моделей и анализа качества работы классифицирующих моделей.
-1. Выполнить предварительную обработку набора данных.
-2. Построить классифицирующие модели с использованием алгоритмов RandomForest, DecisionTree, LogisticRegression. 
-3. Визуализировать значения важности признаков для моделей.
-4. Напишите короткое заключение о наиболее интересных зависимостях, которые Вы обнаружили в результате выполнения работы.
+Samples:
 
-(https://archive.ics.uci.edu/ml/datasets/Covertype) 
+1. Forest fires (https://archive.ics.uci.edu/ml/datasets/Forest+Fires);
+2. Wine quality (https://archive.ics.uci.edu/ml/datasets/Wine+Quality), file winequality-red.csv;
+3. Wine quality (https://archive.ics.uci.edu/ml/datasets/Wine+Quality), file winequality-white.csv;
+4. Bike sharing (https://archive.ics.uci.edu/ml/datasets/Bike+Sharing+Dataset), file day.csv;
+5. Bicycle rental (https://archive.ics.uci.edu/ml/datasets/Bike+Sharing+Dataset), file hour.csv;
 
---
---
---
+### 4 Data clustering
 
+Python program that performs a clustering algorithm. As a data set, selects one of REGRESSION datasets.
+For clustering, the program selects two arbitrary numerical features, adjusting the signs to a standard scale, if necessary.
 
-**Laboratory 3**
+Uses the following clustering algorithms:
 
-***Задание 3. Регрессия***
+1. K-means
+2. Agglomerative clustering
+3. DBScan.
 
-Написать программу на Python, которая обучает четыре регрессионных модели, построенных на наборе с помощью четырёх алгоритмов: линейный регрессор, полиномиальный регрессор, регрессор, основанный на случайном лесе и один из следующих инструментов: Gaussian Process Regression, Support Vector Regression, Gradient Boosting Regressor или AdaBoost Regressor.
-Выбрать признаки, использующиеся при обучении, и, если необходимо, выполнить их предобработку. Разделить выборку на обучающую и тестовую. 
- В работе необходимо исследовать работу алгоритмов с разными значениями гиперпараметров. 
-Для моделей на основе деревьев вывести значения важности признаков. 
-Написать короткий отчет по работе, включив в него программу с комментариями, значения качества моделей (коэффициент детерминации, среднюю квадратичную и среднюю абсолютную ошибки). 
-Выбрать наилучшую модель из полученных регрессоров. 
+The program also conducts an experiment to identify the optimal number of clusters; for each result. Also derivates some quality metric (for example, silhouette coefficient or others). Also plots the clusters and centroids (K-means) for each solution and their hyperparameters. And the end, selects the best combination of algorithm and hyperparameters
 
-Выборка:
-Лесные пожары (https://archive.ics.uci.edu/ml/datasets/Forest+Fires);
+### 5 Data clustering
 
-Качество вина (https://archive.ics.uci.edu/ml/datasets/Wine+Quality) файл winequality-red.csv;   
-
-Качество вина (https://archive.ics.uci.edu/ml/datasets/Wine+Quality) файл winequality-white.csv; 
-
-Аренда велосипедов (https://archive.ics.uci.edu/ml/datasets/Bike+Sharing+Dataset), файл day.csv; 
-
-Аренда велосипедов (https://archive.ics.uci.edu/ml/datasets/Bike+Sharing+Dataset), файл hour.csv;
-
-
---
---
---
-
-**Laboratory 4**
-
-***Задание 4 Кластеризация данных***
-
-Напишите программу на Python, которая выполняет алгоритм кластеризации. В качестве набора данных выберите один из тех, которые вы рассмотрели на предыдущих лабораторных работах. 
-Для кластеризации выделите два произвольных численных признака. 
-При необходимости приведите признаки к стандартному масштабу. 
-Используйте следующие алгоритмы кластеризации: K-means, аггломеративная кластеризация и DBScan. Проведите эксперимент по выявлению оптимального количества кластеров, для каждого результата выведите метрику качества (например, коэффициент силуэта или др.), покажите на графике кластеры и центроиды (K-means) для каждого решения и их гиперпараметров. Выберите лучшее сочетание алгоритма и гиперпараметров, сделайте выводы и отразите проделанную работу в отчёте. 
-
---
---
---
-
-**Laboratory 5**
-
-***Задание 5. Кластеризация данных***
-
-Написать программу на Python, которая обучает нейросетевой классификатор и регрессор, с помощью библиотеки keras. В качестве выборок возьмите варианты, которые Вы исследовали, соответственно, в лабораторной работе №2 и №3. 
-Выбрать признаки, использующиеся при обучении, и, если необходимо, выполнить их предобработку. Разделить выборку на обучающую и тестовую. В работе необходимо исследовать работу алгоритмов обучения с разными значениями параметров структуры и обучения (гиперпараметров) сетей и выбрать наилучшие значения последних. 
-Написать короткий отчет по работе, включив в него программу с комментариями, значения качества моделей (аналогично лабораторным работам 2 и 3). Выбрать лучшую модель, сравнить производительность с соответствующими лучшими решениями из ранее использованных моделей машинного обучения.
-
+Python program that trains a Neural Network classifier and regressor using the Keras library. The program uses the datasets we investigated in 2 and 3, CLASSIFIERS AND REGRESSION respectively, as the training sets. Also it selects the features used in training and, if necessary, perform their preprocessing. The program splits the dataset into training and test sets. The goal is to investigate the performance of the training algorithms with different values of the network structure and training parameters (hyperparameters) and select the best values for the latter.
